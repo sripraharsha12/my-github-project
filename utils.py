@@ -1,0 +1,1 @@
+Cherry-picked utility function
